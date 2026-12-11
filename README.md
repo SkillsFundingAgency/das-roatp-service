@@ -9,12 +9,11 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg?longCache=true&style=flat-square)](https://en.wikipedia.org/wiki/MIT_License)
 
 
-This API encapsulates ROATP Organisation data. This repo and its contained apps are in the process of being deprecated in favour of [das-roatp-api](https://github.com/SkillsFundingAgency/das-roatp-api) 
-
 ### Environment Setup
 UKRLP API secrets are required to run the application. The non-prod secrets are owned by Deven Shah and PP+PROD are owned by Sonny Singh. The have used their respective Gov One login to subscribe to the API on https://beta-find-and-use-an-api.education.gov.uk/index
 For local setup, you can generate your own secrets by  signing up on Find and Use an API and subscribing to the UKRLP API. The secrets must be added to the employer config in the `UkrlpApiAuthentication` section.
 
+> The `ApiAuthentication` configuration is applied on top of Managed Identity to allow FCS to connect to our services directly. 
 
 ### Developer Setup
 
